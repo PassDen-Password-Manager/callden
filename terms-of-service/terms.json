@@ -1,15 +1,108 @@
 {
+  "mailingAddress": "[REGISTERED / POSTAL ADDRESS], West Bengal, India",
   "docTitle": "CallDen Terms of Service",
   "effectiveDate": "December 24, 2026",
   "lastUpdated": "December 24, 2026",
-  "developerName": "Den Studio",
-  "application": "CallDen",
-  "contactEmail": "support@denstudio.app",
+  "developerName": "Den Studio (Pritam Saha)",
+  "application": "CallDen (com.aistudio.callden.kxrqvn, v1.0.0)",
+  "contactEmail": "suppor.callden@gmail.com",
+  "jurisdiction": "West Bengal, India",
+  "websiteUrl": "https://passden-password-manager.github.io/callden/terms-of-service/",
   "sections": [
     {
       "id": "1",
-      "title": "1. Overview",
-      "content": "Coming soon — edit this from the Admin app."
+      "title": "1. About These Terms",
+      "content": "These Terms of Use form a legally binding electronic agreement governing your installation and use of the CallDen Android application and related documentation. By installing, opening, or using CallDen, you agree to these Terms; if you disagree, please uninstall the App.\n\n• Contracting Parties: Agreement between you and Den Studio (operated by Pritam Saha, independent solo developer), West Bengal, India; postal address at [REGISTERED / POSTAL ADDRESS].\n• Service Description: Native Android Phone Dialer supporting calls, contacts, call logs, optional call blocking, custom caller media, QR/vCard sharing, and optional Google Drive app data backup, eligible for Default Phone and Call Screening roles.\n• Documentation URL: Covers the App (com.aistudio.callden.kxrqvn) and documentation pages at https://passden-password-manager.github.io/callden/terms-of-service/.\n• Terms Version and Date: Version 1.0, effective December 24, 2026.\n• Electronic Record: Generated electronically under section 10A of the Information Technology Act, 2000 and requires no physical or digital signature."
+    },
+    {
+      "id": "2",
+      "title": "2. Eligibility",
+      "content": "You must be legally competent under Indian law to enter into these Terms independently. Special rules apply to users under 18 and organisation-managed devices.\n\n• Adult Competency: Under the Indian Contract Act, 1872, independent acceptance requires being at least 18 years of age, of sound mind, and not disqualified by law.\n• Under-18 Policy: CallDen is a general-audience utility application and is not directed at children under 18. Users under 18 should use the app with parent or guardian permission and must not connect optional Google Drive cloud backup or send personal data via support emails without verifiable parent or guardian consent.\n• Organisation Devices: If installed on an organisation-owned or managed device, you confirm you have authority to install and use CallDen under your organisation's policies."
+    },
+    {
+      "id": "3",
+      "title": "3. No App Accounts and Free Service",
+      "content": "CallDen does not require creating a user account or signing in to a developer server, and is offered free of charge.\n\n• No CallDen Account: You do not need to register or sign in to us; we operate no servers storing your contacts, call logs, or passwords.\n• Free Utility App: CallDen is free to use, with no ads, no paid subscriptions, and no in-app payments."
+    },
+    {
+      "id": "4",
+      "title": "4. Licence and Acceptable Use",
+      "content": "We grant you a limited, personal, revocable, non-exclusive, non-transferable, and non-sublicensable licence to install and use CallDen on compatible Android devices for lawful purposes. Misuse of the App or telecommunications networks is prohibited.\n\n• No Reverse Engineering: Do not copy, modify, adapt, translate, reverse engineer, decompile, or disassemble the App except as expressly allowed by law or applicable open-source licences.\n• No Security Bypass: Do not circumvent Android OS security controls, role checks, or Google OAuth protections.\n• No Spam or Robocalls: Do not use CallDen to send unsolicited commercial communications, spam, robocalls, or calls breaching TRAI telecom regulations.\n• No Unlawful Surveillance or Abuse: Do not use CallDen for unlawful surveillance, stalking, harassment, impersonation, fraud, or telecom network interference.\n• No Unauthorised Redistribution: Do not distribute modified or repackaged versions claiming to be official CallDen releases.\n• Legal Compliance: Do not use the Services in violation of any applicable Indian or local law; CallDen is not affiliated with your carrier or emergency dispatch authorities."
+    },
+    {
+      "id": "5",
+      "title": "5. Telecom Integration, Device Roles, and Emergency Calls",
+      "content": "Full calling and screening functionality relies on Android permissions, device roles, and your telecom carrier network. Always exercise caution regarding emergency communications and carrier billing.\n\n• Android Roles and Permissions: Using CallDen as your Default Phone or Call Screening app and enabling special accesses (Full-Screen Incoming Call alerts, Display over other apps, Modify System Settings) is your responsibility to review and manage.\n• Carrier Charges: Voice calls, voicemail, and SMS quick-replies sent via your SMS app use your carrier plan; you are responsible for all call, SMS, roaming, and mobile-data charges (including optional Google Drive backup traffic).\n• Emergency Calling Disclaimer: CallDen routes emergency numbers to Android's built-in dialer intent (ACTION_DIAL) and excludes them from call blocking, but emergency calling depends on your OS, hardware, battery, SIM/carrier, and coverage; never rely exclusively on any third-party dialer app for life-safety emergencies, and switch immediately to your device's pre-installed Phone app if needed."
+    },
+    {
+      "id": "6",
+      "title": "6. Call Blocking and Screening Disclaimer",
+      "content": "CallDen screens incoming calls purely on your device using deterministic rules configured by you. It does not query any cloud spam database or caller-reputation network.\n\n• Local Rule Engine: Filtering evaluates your trustlist, block-all, private/withheld, exact/prefix blocklist, and unknown-caller settings locally.\n• No Guarantee Against Spam: We do not guarantee that all spam, scam, or unwanted calls will be detected or blocked; review your blocklist, prefix rules, and trustlist to avoid blocking important calls such as banks, healthcare, or schools.\n• OEM Background Limits: Device manufacturers and Android battery-optimisation settings may affect call screening, incoming-call notifications, floating banners, or custom ringtones."
+    },
+    {
+      "id": "7",
+      "title": "7. Optional Google Drive Backup",
+      "content": "Connecting Google Drive is entirely optional and disabled by default. When activated, your backup data is stored directly inside your own Google Drive account rather than on any CallDen server.\n\n• Backup Scope: Under Settings > Photo Backup, CallDen uses Google Drive's app-specific hidden data folder scope to sync HD contact photos, metadata manifest (names, normalised phone numbers, lookup keys, checksums, and 90-day deletion markers), and your optional My Card profile directly to your own Google Drive. Once Google Drive is connected, both Auto Backup and Wi-Fi Only default to ON and can be changed by you anytime.\n• Google Terms and Liability: We do not access, host, view, or control your Google Drive account or files; Google's terms govern your storage quota and service, and we are not liable for Google outages, quota limits, revoked tokens, or device-reset data loss.\n• Disconnect vs Delete: You can turn off Auto Backup, disconnect, or permanently delete remote backup data in Settings > Photo Backup; disconnecting alone leaves existing Drive backup files intact until explicitly deleted."
+    },
+    {
+      "id": "8",
+      "title": "8. Third-Party Apps, Sharing, and System Services",
+      "content": "CallDen connects conveniently with messaging apps already installed on your device and standard Android system sheets. You control what you share and with whom.\n\n• Messaging Shortcuts: Optional shortcut buttons for WhatsApp, WhatsApp Business, Telegram, Google Meet, and Signal read data already present in Android Contacts and launch the chosen app directly.\n• Third-Party Responsibility: We do not control those apps or services and are not responsible for their availability, security, content, or privacy practices; their own terms govern your use.\n• Sharing Responsibility: When sharing a contact, vCard (.vcf), phone number, or QR code PNG via Android Share Sheet or displaying a QR code in person, you are responsible for ensuring you have the right to share that information."
+    },
+    {
+      "id": "9",
+      "title": "9. Acceptable Content",
+      "content": "CallDen does not host public user-generated content, profiles, comments, feeds, or messaging servers. Any content you store locally on your device or share externally through CallDen must still comply with applicable law.\n\n• No Public Hosting: We do not operate as a social media platform, marketplace, or public content host.\n• Lawful Content Only: Do not use CallDen to store, transmit, or share content that violates applicable Indian law, infringes someone else's intellectual property or privacy rights, impersonates others, or causes harassment or harm."
+    },
+    {
+      "id": "10",
+      "title": "10. Intellectual Property",
+      "content": "All original rights in CallDen belong to Den Studio or its licensors, while your personal contacts, profile card, and custom media remain completely yours. Bundled fonts and open-source libraries stay with their respective owners.\n\n• App Ownership: CallDen's software, design, interface, and original assets belong to Den Studio (Pritam Saha) or its licensors under the Copyright Act, 1957 and applicable IP laws.\n• Your Data Stays Yours: You retain all rights in your contacts, My Card, custom photos, videos, ringtones, and notes; we claim no ownership or commercial licence over your personal content.\n• Third-Party Fonts and Open-Source Libraries: Bundled fonts (Inter and Roboto Mono, packaged as inter.ttf and roboto_mono.ttf) and open-source libraries belong to their respective owners and remain governed by their applicable licences.\n• Feedback: Bug reports or feature suggestions you voluntarily send may be used to improve CallDen without obligation or compensation, excluding personal data governed by the Privacy Notice.\n• Infringement Notices: Report alleged copyright or trademark infringement to our Grievance Officer in Section 18 with proof of ownership, location in the App, and a good-faith statement."
+    },
+    {
+      "id": "11",
+      "title": "11. Privacy",
+      "content": "Our Privacy Notice is published separately from these Terms and explains how personal data is accessed, stored locally, backed up via Android Auto Backup, or optionally synced to your Google Drive under the DPDP Act, 2023.\n\n• Separate Affirmative Action: Accepting these Terms does not automatically grant Android runtime permissions or enable Google Drive backup; each requires separate user action.\n• DPDP Rights: Your statutory rights, withdrawal steps, and privacy contact channels are set out in the separate Privacy Notice."
+    },
+    {
+      "id": "12",
+      "title": "12. Disclaimers",
+      "content": "We build CallDen with reasonable skill and care, subject to the inherent limitations of mobile operating systems, networks, and third-party APIs. Statutory consumer protections remain preserved.\n\n• As-Is Basis: To the maximum extent permitted by law, CallDen is provided as is and as available without warranties of uninterrupted, error-free, or defect-free operation, universal device compatibility, or uninterrupted third-party app or Google Drive API compatibility.\n• Consumer Rights Preserved: Nothing in these Terms excludes any warranty or statutory right that cannot be waived under Indian law, including rights under the Consumer Protection Act, 2019."
+    },
+    {
+      "id": "13",
+      "title": "13. Limitation of Liability",
+      "content": "Because CallDen is a free, local-only utility application, we cannot accept responsibility for issues outside our direct control, while fully respecting non-waivable consumer protections under Indian law.\n\n• Non-Excludable Rights: Nothing in these Terms excludes or limits any liability or consumer protection that cannot legally be excluded or limited under Indian law, including the Consumer Protection Act, 2019 (or liability for fraud or negligence causing death or personal injury).\n• Reasonable Scope: To the extent permitted by applicable law, Den Studio is not responsible for missed calls, calls filtered by your own blocking rules, carrier or roaming charges, device battery or hardware limits, Google Drive or Android backup outages, or loss of locally stored data resulting from device resets or uninstalling the App."
+    },
+    {
+      "id": "14",
+      "title": "14. User Responsibility",
+      "content": "You are responsible for how you use CallDen on your device and for any content or calls you choose to place or share.\n\n• Lawful Use: You agree to bear responsibility for any direct harm or third-party claims resulting solely from your own unlawful use of CallDen (such as harassment, fraud, or violating telecom laws) or sharing information you do not have permission to share, to the extent allowed by applicable Indian law.\n• Notice: If a claim arises concerning your misuse, we will inform you promptly where legally permitted."
+    },
+    {
+      "id": "15",
+      "title": "15. Termination and Updates",
+      "content": "You are free to stop using CallDen at any time, and we may update, modify, or discontinue features as the App evolves or legal obligations require.\n\n• User Termination: Revoke roles and permissions, disconnect Google Drive backup if enabled, clear App storage, and uninstall CallDen at any time.\n• Service Changes: We may modify or discontinue CallDen or specific features (such as optional Drive backup) or restrict access where legally or security-required via distribution updates.\n• Surviving Clauses: Sections 10, 12, 13, 14, 17, 18, and 19 survive uninstallation or cessation of use where relevant."
+    },
+    {
+      "id": "16",
+      "title": "16. Changes to These Terms",
+      "content": "We may revise these Terms periodically to reflect App updates or legal requirements.\n\n• Advance Notice: Material changes will be communicated at least [NOTICE DAYS, e.g. 15] days in advance via release notes, in-app notice, or policy URL, except urgent legal or security updates.\n• Acceptance: Continuing to use CallDen after the effective date constitutes acceptance; if you disagree, stop using and uninstall the App."
+    },
+    {
+      "id": "17",
+      "title": "17. Governing Law and Disputes",
+      "content": "These Terms are governed by the laws of India, with informal good-faith resolution encouraged before formal proceedings. Consumer forum remedies under Indian law are fully preserved.\n\n• Informal Resolution: Contact the Grievance Officer in Section 18 first so we can attempt good-faith resolution within 30 days.\n• Court Jurisdiction: Subject to applicable consumer protection laws, disputes arising out of these Terms are subject to the exclusive jurisdiction of the competent courts in West Bengal, India.\n• Consumer Remedies Preserved: Nothing restricts a consumer from approaching the District, State, or National Consumer Disputes Redressal Commission (including under section 34 of the Consumer Protection Act, 2019), and no clause shortens statutory limitation periods under section 28 of the Indian Contract Act, 1872."
+    },
+    {
+      "id": "18",
+      "title": "18. Grievance Officer and Contact",
+      "content": "Use the contact details below for complaints, IP notices, or disputes relating to CallDen. Include your name, contact details, device/App version, and a clear description of the issue.\n\n• Developer / Operator: Den Studio (operated by Pritam Saha, independent solo developer)\n• Grievance Officer Name: Pritam Saha\n• Grievance Officer Email: suppor.callden@gmail.com\n• General Support Email: suppor.callden@gmail.com\n• Telephone: [GRIEVANCE OFFICER PHONE]\n• Postal Address: [REGISTERED / POSTAL ADDRESS], West Bengal, India"
+    },
+    {
+      "id": "19",
+      "title": "19. General Terms",
+      "content": "The following standard legal terms govern how these Terms operate alongside applicable Indian law.\n\n• Entire Agreement: These Terms, together with expressly referenced separate notices such as the Privacy Notice, form the entire agreement regarding CallDen.\n• Severability: If any provision is held invalid or unenforceable, remaining provisions stay in full force.\n• No Waiver: Delay or failure to enforce a right does not waive it.\n• Assignment: You may not assign these Terms; we may transfer them to a successor entity transferring the App provided your rights are not materially reduced.\n• Force Majeure: Neither party is liable for failures caused by events beyond reasonable control such as natural disasters, telecom/internet outages, government orders, epidemics, or war.\n• Language: These Terms are published in English; any convenience translations are subordinate to the extent permitted by applicable law."
     }
   ]
 }
