@@ -1,2 +1,112 @@
-yhu
-hh
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CallDen — Legal &amp; Compliance</title>
+  <style>
+    :root {
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --blue: #007AFF;
+      --blue-tint: #E5F1FF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .hub {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 32px 24px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--blue-tint);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      letter-spacing: 0.3px;
+    }
+    h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .desc { color: var(--muted); font-size: 14.5px; line-height: 1.6; margin-bottom: 24px; }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .link-card:hover {
+      border-color: var(--blue);
+      background: #EEF6FF;
+    }
+    .link-title { font-weight: 700; font-size: 15.5px; margin-bottom: 2px; }
+    .link-sub { font-size: 12.5px; color: var(--muted); }
+    .arrow { color: var(--blue); font-size: 18px; font-weight: 700; }
+    .meta-footer {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid #F1F5F9;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .meta-footer a { color: var(--blue); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="hub">
+    <div class="badge">RIYUK • LEGAL PORTAL</div>
+    <h1>CallDen</h1>
+    <p class="desc">Official Privacy Policy and Terms of Service for the CallDen Android Phone Dialer application (<code>com.riyuk.callden</code>).</p>
+
+    <div class="links">
+      <a class="link-card" href="./privacy-policy/">
+        <div>
+          <div class="link-title">Privacy Policy</div>
+          <div class="link-sub">Local-first architecture, permissions &amp; DPDP Act rights</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="./terms-of-service/">
+        <div>
+          <div class="link-title">Terms of Service</div>
+          <div class="link-sub">Usage terms, calling disclaimers &amp; legal information</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="meta-footer">
+      Developer: <strong>Riyuk</strong> (Pritam Saha) • West Bengal, India<br />
+      Support: <a href="mailto:support.callden@gmail.com">support.callden@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>
