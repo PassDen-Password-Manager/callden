@@ -1,1 +1,154 @@
-tyyy
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CallDen</title>
+  <style>
+    :root {
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --blue: #007AFF;
+      --blue-tint: #E5F1FF;
+      --text: #0F172A;
+      --body-text: #334155;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 0 16px 64px;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(244, 245, 247, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      margin: 0 -16px 24px;
+      padding: 12px 16px;
+    }
+    .topbar-inner {
+      max-width: 780px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { font-weight: 800; font-size: 16px; color: var(--text); text-decoration: none; }
+    .nav-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+    .nav-pills a {
+      text-decoration: none; font-size: 12.5px; font-weight: 600;
+      padding: 6px 12px; border-radius: 999px;
+      background: #E9ECEF; color: #374151;
+    }
+    .nav-pills a.active { background: var(--blue-tint); color: var(--blue); }
+    .container { max-width: 780px; margin: 0 auto; }
+    .header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .meta-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px 16px; margin-top: 14px; padding-top: 14px;
+      border-top: 1px solid #F1F5F9; font-size: 13px; color: var(--muted);
+    }
+    .meta-grid strong { color: var(--text); }
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
+    }
+    .section-card h2 {
+      font-size: 17px; font-weight: 700; color: var(--text);
+      margin-bottom: 10px;
+    }
+    .section-card p {
+      font-size: 14.5px; color: var(--body-text);
+      white-space: pre-line;
+      word-break: break-word;
+    }
+    .status { text-align: center; color: var(--muted); padding: 48px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">CallDen</a>
+      <div class="nav-pills">
+        <a class="active" href="../privacy-policy/">Privacy Policy</a>
+        <a href="../terms-of-service/">Terms of Service</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="header-card">
+      <h1 id="docHeading">CallDen Privacy Policy</h1>
+      <div class="meta-grid" id="metaGrid">Loading details...</div>
+    </div>
+    <main id="docContainer"><div class="status">Loading document...</div></main>
+  </div>
+
+  <script>
+    const JSON_PATH = "./policy.json";
+
+    async function loadDoc() {
+      const container = document.getElementById("docContainer");
+      const metaGrid = document.getElementById("metaGrid");
+      try {
+        const res = await fetch(JSON_PATH + "?v=" + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+
+        if (data.docTitle) document.getElementById("docHeading").textContent = data.docTitle;
+
+        const metaItems = [
+          ["Effective Date", data.effectiveDate],
+          ["Last Updated", data.lastUpdated],
+          ["Developer", data.developerName],
+          ["Application", data.application || "CallDen (com.riyuk.callden)"],
+          ["Support Contact", data.contactEmail],
+          ["Location", data.mailingAddress || data.jurisdiction]
+        ].filter(pair => pair[1]);
+
+        metaGrid.innerHTML = metaItems
+          .map(([k, v]) => `<div><strong>${k}:</strong> ${escapeHtml(v)}</div>`)
+          .join("");
+
+        container.innerHTML = "";
+        (data.sections || []).forEach(sec => {
+          const card = document.createElement("section");
+          card.className = "section-card";
+          const h2 = document.createElement("h2");
+          h2.textContent = sec.title;
+          const p = document.createElement("p");
+          p.textContent = sec.content;
+          card.appendChild(h2);
+          card.appendChild(p);
+          container.appendChild(card);
+        });
+      } catch (e) {
+        metaGrid.textContent = "Unable to load document metadata.";
+        container.innerHTML = '<div class="status">Failed to load content. Please try again.</div>';
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+    loadDoc();
+  </script>
+</body>
+</html>
